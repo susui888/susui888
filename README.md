@@ -19,7 +19,7 @@
 
 ## Highlights
 
-- **Observability Platform** – End-to-end telemetry collection, analytics, and alerting powered by Cloudflare Workers.
+- **Observability Platform** – End-to-end telemetry collection, analytics, and alerting powered by Prometheus, Grafana, and Elasticsearch.
 - **Spring Telemetry Pipeline** – Automated ingestion of application and infrastructure metrics from Spring Boot services.
 - **Real-Time Monitoring** – Interactive dashboards, incident tracking, and PagerDuty integrations.
 - **Cloud-Native Infrastructure** – Dockerized deployments, Nginx reverse proxy, and CI/CD automation.
@@ -31,7 +31,6 @@ Mobile          Kotlin (Android) • Jetpack Compose • SwiftUI
 Backend         Java 21 • Spring Boot 3 • PostgreSQL • Hibernate
 Frontend        TypeScript • Astro • React
 Edge Platform   Cloudflare Workers • D1 • R2
-Infrastructure  Docker • Nginx • GitHub Actions
-Observability   Micrometer • Spring Actuator • Telemetry • Alerting
+Infrastructure  Docker • Nginx • Prometheus • Grafana • Elasticsearch
 ```
 
